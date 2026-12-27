@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapid Fire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rapid Fire</h1>
+    <p>Tech quiz. 15 seconds a question.</p>
+  </header>
+
+  <main>
+    <section id="start-screen" class="box">
+      <h2>Ready?</h2>
+      <p>12 questions. You can also answer with keys 1 to 4.</p>
+      <p id="best-start"></p>
+      <button id="start-btn" class="main-btn">Start quiz</button>
+    </section>
+
+    <section id="quiz-screen" class="box" hidden>
+      <div class="top">
+        <span id="progress"></span>
+        <span id="score"></span>
+        <span id="timer"></span>
+      </div>
+      <div class="bar"><div id="fill"></div></div>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+    </section>
+
+    <section id="result-screen" class="box" hidden>
+      <h2>Time's up!</h2>
+      <p id="final-score"></p>
+      <p id="best-end"></p>
+      <div id="review"></div>
+      <button id="restart-btn" class="main-btn">Play again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
