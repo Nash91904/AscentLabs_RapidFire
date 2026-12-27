@@ -16,7 +16,7 @@ Download the files and open `index.html` in a browser.
 - Answer with keys 1 to 4
 
 ## Built with
-HTML, CSS and JavaScript, with help from AI tools.
+HTML, CSS and JavaScript
 
 ## Screenshots
 ![Question screen](ss1.png)
