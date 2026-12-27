@@ -99,7 +99,7 @@ function choose(picked) {
     missed.push(item);
   }
 
-  setTimeout(nextQuestion, 1500);
+  setTimeout(nextQuestion, 800);
 }
 
 function nextQuestion() {
